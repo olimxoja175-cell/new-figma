@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+        width: 100%;
+        min-height: 100vh;
+        background-color: white;
+        
+}   
+.link{
+    padding-left: 1000px;
+    padding-top: 30px;
+    gap: 33px;
+    font-weight: 600;
+}
+nav .link{
+    display: flex;
+    font-size: 20px;
+}
+nav .link li{
+    list-style: none;
+}
+nav .link li a{
+    text-decoration: none;
+    color: black;
+}
+.Work{
+    margin-top: 160px;
+    margin-left: 235px;
+    font-size: 24px;
+    font-weight: 900;
+}
+#rasm2{
+    width: 246px;
+    height: 200px;
+    padding-top: 42px;
+    margin-left: 235px;
+}
+.cantent{
+    display: flex;
+}
+.orab{
+     display: flex;
+     gap: 36px;
+}
+.orab .tugma{
+    width: 62px;
+    height: 25px;
+    background-color: rgba(20, 40, 80, 1);
+    border-radius: 30px;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    font-weight: 900;
+    margin-top: 20px;
+    margin-left: 18px;
+}
+.orab h3{
+    margin-top: 19px;
+    color: grey;
+    font-size: 20px;
+    font-weight: 400;
+}
+.orab-turuchi h1{
+    margin-top: -10px;
+    font-weight: 700;
+    font-size: 30px;
+    margin-left: +18px;
+    margin-top: 30px;
+}
+.orab-turuchi p{
+    width: 534px;
+    height: 93px;
+    margin-left: 18px;
+    margin-top: 18px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+}
+.cantent2{
+    display: flex;
+}
+.orab{
+     display: flex;
+     gap: 36px;
+}
+.eng-past{
+    width: 100%;
+    height: 182px;
+    margin-top: 100px;
+    padding-left: 45%;
+    padding-top: 70px;
+}
+.icons{
+    display: flex;
+    font-size: 35px;
+    gap: 20px;
+}
+.eng-past h6{
+    font-weight: 400;
+    font-size: 14px;
+    padding-top: 26px;
+    padding-left: 13px;
+}

@@ -1,0 +1,233 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+        width: 100%;
+        min-height: 100vh;
+        background-color: white;
+        
+}   
+.link{
+    padding-left: 1000px;
+    padding-top: 30px;
+    gap: 33px;
+    font-weight: 600;
+}
+nav .link{
+    display: flex;
+    font-size: 20px;
+}
+nav .link li{
+    list-style: none;
+}
+nav .link li a{
+    text-decoration: none;
+    color: black;
+}
+
+.cards{
+    margin-left: 100px;
+}
+
+.card h1{
+    width: 426px;
+    height: 105px;
+    font-weight: 700;
+    font-size: 44px;
+}
+.card p{
+    width: 497px;
+    height: 68px;
+    text-align: justify;
+    margin-top: 40px;
+    color: rgba(33, 36, 61, 1);
+    font-weight: 400;
+}
+.card button{
+    width: 208px;
+    height: 47px;
+    color: white;
+    background-color: rgba(255, 100, 100, 1);
+    padding: 9px 20px;
+    margin-top: 38px;
+    font-weight: 500px;
+}
+.cards{
+    display: flex;
+    padding-top: 158px;
+    padding-left: 148px;
+}
+img{
+    width: 243px;
+    height: 243px;
+    margin-left: 256px;
+}
+.boshqaruvchi{
+    display: flex;
+    gap: 20px;
+    margin-top: 69px;
+}
+main{
+    width: 100%;
+    height: 356px;
+    background-color: rgb(231, 245, 245);
+}
+main h1{
+    font-weight: 400;
+    margin-left: 240px;
+    margin-top: 50px;
+}
+.linkk{
+    margin-left:1013px;
+    margin-top: -30px;
+}
+main .linkk li{
+    list-style: none;
+    font-size: 18px
+}
+main .linkk li a{
+    text-decoration: none;
+    margin-left: 200px;
+}
+main h1{
+    padding-top: 30px;
+}
+.bosh{
+    display: flex;
+    gap: 20px;
+}
+.card3{
+    width: 418px;
+    height: 255px;
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 238px;
+    border-radius: 5px;
+}
+.card3 h2{
+    font-size: 26px;
+    font-weight: 700;
+    padding-left: 23px;
+    padding-top: 24px;
+}
+.card3 #text{
+    display: flex;
+    gap: 30px;
+    padding-left: 23px;
+    padding-top: 17px;
+}
+#text h3{
+    font-weight: 400;
+    font-size: 18px;
+}
+.card3 p{
+    width: 318px;
+    height: 117px;
+    margin-left: 23px;
+    margin-top: 21px;
+    font-weight: 400;
+    font-size: 16px;
+}
+.card4{
+     width: 418px;
+    height: 255px;
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 148px;
+    border-radius: 5px;
+}
+.card4 h2{
+    font-size: 26px;
+    font-weight: 700;
+    padding-left: 23px;
+    padding-top: 24px;
+}
+.card4 #text{
+    display: flex;
+    gap: 30px;
+    padding-left: 23px;
+    padding-top: 17px;
+}
+.card4 p{
+    width: 318px;
+    height: 117px;
+    margin-left: 23px;
+    margin-top: 21px;
+    font-weight: 400;
+    font-size: 16px;
+}
+#rasm2{
+    width: 246px;
+    height: 200px;
+    padding-top: 42px;
+}
+.cantent{
+    display: flex;
+}
+.orab{
+     display: flex;
+     gap: 36px;
+}
+.orab .tugma{
+    width: 62px;
+    height: 25px;
+    background-color: rgba(20, 40, 80, 1);
+    border-radius: 30px;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    font-weight: 900;
+    margin-top: 20px;
+    margin-left: 18px;
+}
+.orab h3{
+    margin-top: 19px;
+    color: grey;
+    font-size: 20px;
+    font-weight: 400;
+}
+.orab-turuchi h1{
+    margin-top: -10px;
+    font-weight: 700;
+    font-size: 30px;
+    margin-left: +18px;
+}
+.orab-turuchi p{
+    width: 534px;
+    height: 93px;
+    margin-left: 18px;
+    margin-top: 18px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+}
+.cantent2{
+    display: flex;
+}
+.orab{
+     display: flex;
+     gap: 36px;
+}
+.eng-past{
+    width: 100%;
+    height: 182px;
+    margin-top: 900px;
+    border: 1px solid black;
+    padding-left: 45%;
+    padding-top: 70px;
+}
+.icons{
+    display: flex;
+    font-size: 35px;
+    gap: 20px;
+}
+.eng-past h6{
+    font-weight: 400;
+    font-size: 14px;
+    padding-top: 26px;
+    padding-left: 13px;
+}
+
